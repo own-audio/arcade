@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./own.audio Music.sh</path>
+    <name>own.audio Music</name>
+    <desc>Play a song, an album or a playlist from your own.audio library. The music keeps playing while you play games.</desc>
+    <image>./images/own-audio.png</image>
+    <developer>own.audio</developer>
+    <genre>Music</genre>
+  </game>
+</gameList>
